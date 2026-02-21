@@ -10,6 +10,6 @@ while True:
     # Check for all events, checar o eventos
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
-            print('Quittng)
+            print('Quittng...')
             pygame.quit() # close window, fechar a janela
             quit() #end pygame, fecha o pygame
